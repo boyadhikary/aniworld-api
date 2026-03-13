@@ -1,0 +1,6 @@
+name = "aniworld"
+main = "src/index.js"
+compatibility_date = "2024-03-11"
+
+[vars]
+# You can add configuration variables here
